@@ -112,4 +112,4 @@ Các tỷ lệ tốc độ so với 200 bước. `ms_per_call` trong CSV đo m�
 - [x] Viết đủ bốn phần của `report.md` theo [README](README.md), dùng số đo trong `results.csv` và ghi rõ lựa chọn bằng validation.
 - [x] Chạy lại `python verify.py --rerun 2` sau khi hoàn thành bonus: 13/13 mục PASS. Hai dòng được chọn chạy lại là CNN `w8-flatten` seed 1 và MLP `default` seed 0 với `--permute`; các accuracy khớp CSV trong ngưỡng 0,003. Đã có mã TODO Bước 1–4, 13 dòng `results.csv`, báo cáo đủ bốn phần và bonus, ba dòng `diffusion.csv` cùng ba ảnh mẫu 200/20/5 bước. Hai test Mamba vẫn chưa làm, ngoài phạm vi diffusion.
 
-Nhánh nộp bài cá nhân: `codex/submission-2a202603392` trên repo `quangbg004/K5-L3-Track4-DAY17-NguyenTuanQuang-2A202603392-NeuralNetworkArchitectures`.
+Nhánh nộp bài cá nhân: `main` trên repo `quangbg004/K5-L3-Track4-DAY17-NguyenTuanQuang-2A202603392-NeuralNetworkArchitectures`.
