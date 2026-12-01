@@ -3,3 +3,12 @@ __pycache__/
 .pytest_cache/
 .venv/
 *.pt
+
+# Lab instructions retained locally.
+/README.md
+/CHECKPOINTS.md
+/SUBMISSION.md
+/RULES.md
+/RUBRIC.md
+/docs/
+/guide/
